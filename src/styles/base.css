@@ -54,6 +54,13 @@ a:hover {
     color: var(--color-accent);
 }
 
+/* Desktop: clip instead of hidden, so body isn't a scroll container and the sticky header works */
+@media (min-width: 769px) {
+    body {
+        overflow-x: clip;
+    }
+}
+
 /* Responsive */
 @media (max-width: 768px) {
     body {

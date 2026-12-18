@@ -77,6 +77,12 @@ import Footer from '../components/Footer.astro';
                 min-height: 100vh !important;
                 overflow: auto !important;
             }
+            /* Keep body from being a scroll container so the sticky header works */
+            @media (min-width: 769px) {
+                body {
+                    overflow: visible !important;
+                }
+            }
             body {
                 display: flex;
                 flex-direction: column;

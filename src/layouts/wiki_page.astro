@@ -42,6 +42,13 @@ const formattedTitle = (frontmatter.title || 'Untitled')
 
   }
 
+  /* Desktop: let body grow with its content so the sticky header stays for the whole page */
+  @media (min-width: 769px) {
+    body {
+      height: auto;
+    }
+  }
+
   /* 3. Make the main content area expand to fill the screen */
   .page-content {
     flex: 1;
