@@ -111,4 +111,27 @@ export const title = 'Iridesce';
     width: 80%;
     left: 10%;
 }
+
+/* Mobile */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        padding: var(--spacing-sm) var(--spacing-md);
+    }
+
+    .logo {
+        font-size: 2.25rem;
+    }
+
+    .nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0;
+    }
+
+    .nav a {
+        font-size: 1.1rem;
+        padding: var(--spacing-sm);
+    }
+}
 </style>
