@@ -8,5 +8,5 @@ Auraweft is the tale of three heroes from [[mythos/aurea/people/asterum/asterum-
 
 [[mythos/aurea/people/asterum/zephiel-gale|zephiel-gale]]
 [[mythos/aurea/people/asterum-students/khar-lo-flameheart|khar-lo-flameheart]]
-[[mythos/aurea/people/asterum-students/rogue_nully|rogue_nully]]
+[[mythos/aurea/people/asterum-students/Daha Thaelab|Daha Thaelab]]
 

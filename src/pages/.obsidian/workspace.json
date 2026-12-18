@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "mythos/aurea/stories/auraweft/sessions/001-welcome-to-asterum-academy.md",
+                "file": "mythos/aurea/stories/auraweft/sessions/002-the-frigid-wasteland.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "001-welcome-to-asterum-academy"
+              "title": "002-the-frigid-wasteland"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "mythos/aurea/stories/auraweft/sessions/001-welcome-to-asterum-academy.md",
+                "file": "mythos/aurea/stories/auraweft/sessions/002-the-frigid-wasteland.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -189,10 +189,15 @@
   },
   "active": "aee890c57f91e724",
   "lastOpenFiles": [
-    "mythos/aurea/locations/crater-lake.md",
+    "Pasted image 20261120193853.png",
+    "mythos/aurea/people/asterum/zephiel-gale.md",
+    "mythos/aurea/stories/auraweft/sessions/002-the-frigid-wasteland.md",
+    "mythos/aurea/people/asterum-students/Daha Thaelab.md",
+    "mythos/aurea/people/asterum/augustus-rain.md",
     "mythos/aurea/stories/auraweft/sessions/001-welcome-to-asterum-academy.md",
     "mythos/aurea/stories/auraweft/sessions.md",
     "mythos/aurea/stories/auraweft.md",
+    "mythos/aurea/locations/crater-lake.md",
     "mythos/aurea.md",
     "mythos/aurea/languages.md",
     "mythos/aurea/people/asterum/asterum academy/map.md",
@@ -200,7 +205,6 @@
     "Pasted image 20261113210859.png",
     "mythos/aurea/locations/cities/ouldiv.md",
     "mythos/aurea/people/asterum/seraphina-gale.md",
-    "mythos/aurea/people/asterum/zephiel-gale.md",
     "mythos/aurea/people/asterum-students/khar-lo-flameheart.md",
     "mythos/aurea/locations/cities/creblen.md",
     "mythos/aurea/locations/cities/sobat.md",
@@ -209,19 +213,15 @@
     "mythos/aurea/people/asterum-students/brim.md",
     "mythos/aurea/locations/the-abyss.md",
     "mythos/aurea/locations.md",
-    "mythos/aurea/people/asterum/augustus-rain.md",
     "mythos/aurea/stories/auraweft/sessions",
     "mythos/aurea/stories/auraweft",
     "mythos/aurea/people.md",
     "mythos/aurea/people/asterum.md",
     "mythos/aurea/people/chimera.md",
     "mythos/aurea/people/humans.md",
-    "mythos/aurea/people/asterum/technology/chameleon.md",
-    "mythos/aurea/people/asterum/technology/vessel.md",
     "mythos/aurea/people/asterum/asterum academy",
     "mythos/aurea/stories",
     "Untitled.base",
-    "mythos/auraweft.md",
     "mythos/auraweft/locations/Western Plains",
     "mythos/aurea/people/guardians",
     "mythos/aurea/locations",

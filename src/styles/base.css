@@ -5,10 +5,12 @@
     padding: 0;
 }
 
-html, body {
-    height: 100vh;
-    overflow: hidden;
+html {
     scroll-behavior: smooth;
+}
+
+html, body {
+    overflow-x: hidden;
 }
 
 body {
